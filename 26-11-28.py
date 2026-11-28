@@ -16,4 +16,16 @@ def solution(arr):
         if x%2==1 and x>50:
             answer.append(x)
     return answer
-
+#Number of duplicate numbers
+def solution(array, n):
+    y=0
+    for x in array:
+        if x==n:
+            y=y+1
+    answer = y
+    return answer
+#인덱스 바꾸기
+def solution(my_string, num1, num2):
+    s=list(my_string)
+    s[num1],s[num2]=s[num2],s[num1]
+    return "".join(s)
